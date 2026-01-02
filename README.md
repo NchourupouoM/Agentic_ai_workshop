@@ -96,7 +96,7 @@ os.environ["GOOGLE_API_KEY"] = "votre_clé_ici"
 ```
 workshop-agents-ia/
 │
-├── Workshop_Agents_IA_90min.ipynb  # Notebook principal du workshop
+├── Workshop_Agents_IA.ipynb  # Notebook principal du workshop
 ├── README.md                        # Ce fichier
 ├── requirements.txt                 # Dépendances Python
 └── .env.example                     # Exemple de fichier de configuration
